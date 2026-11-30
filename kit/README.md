@@ -18,10 +18,20 @@ Solo para piezas PI. No usar en Soy Petra.
 | scratch_disco.mp3 | Giro «Mito vs realidad» |
 | sello_sonoro_petra_inmobiliaria.mp3 | Sello de marca, siempre al cierre con el logo |
 
-## musica/<ánimo>/
-Ánimos: `calido`, `energetico`, `elegante`, `tranquilo`, `curioso`.
-Pendiente de poblar (Pixabay está bloqueado desde la nube; se generará con ElevenLabs Music).
-Cada pista: `<ánimo>/<nombre>.mp3` + licencia anotada aquí.
+## musica/<ánimo>/ (ElevenLabs Music v2.5, generadas 30 nov 2026, instrumentales, 40 s, mp3 44.1 kHz)
+Licencia: generadas con la cuenta ElevenLabs (plan Creator, uso comercial permitido). Sin letra. Uso exclusivo PI.
+Todas vienen masterizadas entre −12 y −16 LUFS: bajarlas a −20/−24 dB bajo la voz al mezclar.
+
+| Ánimo | Archivos | Cómo suena | Úsala para |
+|---|---|---|---|
+| calido | calido_01–03.mp3 | Pop acústico: guitarra, piano suave, shaker, ~95 BPM | Hogar, familia, «así se vive aquí», testimonios |
+| elegante | elegante_01–03.mp3 | Deep house / nu-jazz: Rhodes, bajo suave, cuerdas, ~105 BPM | Acabados, recorridos de apartamento, zonas sociales |
+| tranquilo | tranquilo_01–03.mp3 | Lo-fi ambient: piano, pads, ~75 BPM | Alrededores, parques, explicaciones con mucho texto |
+| energetico | energetico_01–03.mp3 | Electro-pop: bombo 4/4, synths brillantes, ~120 BPM | Ganchos rápidos, «disponible ya», precios, ofertas |
+| curioso | curioso_01–03.mp3 | Pizzicato, marimba, beat saltarín, ~100 BPM | Mito vs realidad, «¿sabías que…?», datos (estrato, admón.) |
+
+Las tres de cada ánimo salen del mismo prompt: son variaciones, no repetir la misma en la semana.
+Flujo de origen en ElevenLabs: «PI · Kit música (Petra Inmobiliaria)». Costo: 15 pistas × 600 = 9.000 créditos.
 
 ## Reglas de mezcla (Editor)
 - Una pista por ánimo; no repetir la misma pista en la misma semana. Anotar en la Bitácora qué pista se usó.
